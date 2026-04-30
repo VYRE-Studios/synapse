@@ -1,0 +1,8 @@
+node_modules
+.svelte-kit
+build
+dist
+target
+src-tauri/target
+.env
+*.log
