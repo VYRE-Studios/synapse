@@ -17,7 +17,7 @@
     "@sveltejs/kit": "^2.20.4",
     "@sveltejs/vite-plugin-svelte": "^5.0.3",
     "@tauri-apps/cli": "^2.5.0",
-    "svelte": "^5.25.8",
+    "svelte": "^5.55.7",
     "typescript": "^5.8.3",
     "vite": "^6.2.6"
   }
